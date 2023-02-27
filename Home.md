@@ -12,5 +12,5 @@ Hey students! Welcome to the Project Trigger wiki! This page is used to provide 
 - To start the test documentation server - `npm start`
 - To Deploy the documentation to the live page - 
 ```
-cmd /C 'set "GIT_USER=<GITHUB_USERNAME>" && npm deploy'
+cmd /C 'set "GIT_USER=<GITHUB_USERNAME>" && npm run deploy'
 ```
